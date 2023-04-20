@@ -1,0 +1,2 @@
+Welcome to the nitesh wiki!
+https://www.google.com/search?rlz=1C1RXQR_enIN1041IN1041&biw=1024&bih=657&sxsrf=APwXEdeYCMYmFaYAPBdcKEc-ABpyXtnI9g:1681985322644&q=file:///%5Bfile:///C:/Users/Lenovo/Document/learn.html%5D&spell=1&sa=X&ved=2ahUKEwjCpbHNm7j-AhVTTWwGHQAXCvYQBSgAegQIBRAB
